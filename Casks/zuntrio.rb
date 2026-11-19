@@ -10,6 +10,7 @@ cask "zuntrio" do
   # Zuntrio is in beta, so include GitHub pre-releases. Drop the block after the first stable release.
   livecheck do
     url :url
+    regex(/^v?(\d+(?:\.\d+)+(?:-beta\.\d+)?)$/i)
     strategy :github_releases do |json, regex|
       json.map do |release|
         next if release["draft"]
