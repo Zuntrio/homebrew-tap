@@ -12,7 +12,7 @@ cask "zuntrio" do
     strategy :github_releases
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Zuntrio.app"
 
