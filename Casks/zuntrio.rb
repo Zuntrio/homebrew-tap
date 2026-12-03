@@ -7,10 +7,10 @@ cask "zuntrio" do
   desc "Keyboard-first window manager"
   homepage "https://zuntrio.app/"
 
-  # Zuntrio is in beta, so include GitHub pre-releases. Drop the block after the first stable release.
+  # Zuntrio is in pre-release, so include GitHub pre-releases. Drop the block after the first stable release.
   livecheck do
     url :url
-    regex(/^v?(\d+(?:\.\d+)+(?:-beta\.\d+)?)$/i)
+    regex(/^v?(\d+(?:\.\d+)+(?:-(?:beta|rc)\.\d+)?)$/i)
     strategy :github_releases do |json, regex|
       json.map do |release|
         next if release["draft"]
