@@ -1,6 +1,6 @@
 cask "zuntrio" do
-  version "1.0.0-rc.1"
-  sha256 "e1cde883360483a7f5324ba63aef1add0f1527b6d7be125f51ec4a7b483b7acf"
+  version "1.0.0-rc.2"
+  sha256 "4a9d81b625ee33c591706dc3d5736ef51c47d2fb550d0659321650d4bbfab307"
 
   url "https://github.com/Zuntrio/zuntrio/releases/download/v#{version}/Zuntrio.zip"
   name "Zuntrio"
